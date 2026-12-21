@@ -10,7 +10,7 @@
 
 ###
 
-<h3 align="left">Software Engineer with experience building Full Stack, ML and Backend systems systems.<br><br>- 🔭 Actively looking for opportunities where I can contribute to impact driven teams.<br>- 📚 Recently Graduated with a Masters in Computer Science<br>- ⚡ In my free time I like to build cool stuff</h3>
+<br>- 📚 Software Engineer with hands-on experience in building full-stack applications and LLM systems.<br>- 🔭 Actively looking for opportunities where I can contribute to impact driven teams.<br>- ⚡ In my free time I like to build cool stuff</h3>
 
 ###
 
